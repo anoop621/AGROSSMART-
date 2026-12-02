@@ -1,0 +1,746 @@
+
+/* =========================================
+   AGROGUARD - ORGANIC FARMING
+   Complete Responsive CSS
+========================================= */
+
+.organic-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 0 35px;
+  color: #183b2b;
+  font-family: inherit;
+}
+
+.organic-page * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.organic-hero {
+  min-height: 245px;
+  padding: 35px;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #174c31, #39804c);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.organic-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.organic-eyebrow,
+.organic-section-heading > span,
+.organic-advisor-heading > div:last-child > span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.organic-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c8e9c9;
+}
+
+.organic-hero h1 {
+  font-size: clamp(30px, 5vw, 45px);
+  margin: 17px 0 8px;
+}
+
+.organic-hero p {
+  color: #e0f0e2;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.organic-hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.organic-hero-tags span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.13);
+  padding: 9px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+
+.organic-hero-icon {
+  color: rgba(255, 255, 255, 0.25);
+  padding: 20px;
+}
+
+/* =========================================
+   LANGUAGE SELECTOR
+========================================= */
+
+.organic-language {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin: 22px 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.organic-language select,
+.organic-form-grid input,
+.organic-form-grid select,
+.organic-question textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce7dc;
+  border-radius: 9px;
+  background: white;
+  color: #183b2b;
+  font: inherit;
+  outline: none;
+}
+
+.organic-language select {
+  width: auto;
+  min-width: 125px;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.organic-section-heading {
+  margin: 32px 0 20px;
+}
+
+.organic-section-heading > span {
+  color: #39804c;
+}
+
+.organic-section-heading h2 {
+  font-size: 26px;
+  margin: 7px 0;
+}
+
+.organic-section-heading p {
+  color: #718275;
+  font-size: 14px;
+}
+
+/* =========================================
+   FARMING GUIDE CARDS
+========================================= */
+
+.organic-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.organic-guide-card {
+  text-align: left;
+  border: 1px solid #e0eae0;
+  background: white;
+  border-radius: 15px;
+  padding: 21px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #183b2b;
+}
+
+.organic-guide-card:hover,
+.organic-guide-card.selected {
+  border-color: #4c9860;
+  transform: translateY(-3px);
+  box-shadow: 0 9px 24px rgba(30, 80, 40, 0.08);
+}
+
+.organic-guide-icon,
+.organic-ai-icon {
+  width: 49px;
+  height: 49px;
+  border-radius: 13px;
+  background: #eaf5e9;
+  color: #347b43;
+  display: grid;
+  place-items: center;
+  margin-bottom: 17px;
+}
+
+.organic-guide-card > span {
+  color: #54855c;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.organic-guide-card h3 {
+  font-size: 17px;
+  margin: 10px 0;
+}
+
+.organic-guide-card p {
+  color: #718075;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 65px;
+}
+
+.organic-guide-card strong {
+  color: #347b43;
+  font-size: 12px;
+}
+
+.organic-guide-detail {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background: #edf7ed;
+  border: 1px solid #d4e9d4;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 18px;
+  color: #285b36;
+}
+
+.organic-guide-detail h3 {
+  margin: 0 0 7px;
+}
+
+.organic-guide-detail p {
+  margin: 0;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* =========================================
+   AI ADVISOR SECTION
+========================================= */
+
+.organic-advisor {
+  margin-top: 35px;
+  background: white;
+  border: 1px solid #e1e9df;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 28px rgba(30, 70, 40, 0.05);
+}
+
+.organic-advisor-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.organic-ai-icon {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.organic-advisor-heading > div:last-child > span {
+  color: #488653;
+  font-size: 10px;
+}
+
+.organic-advisor-heading h2 {
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.organic-advisor-heading p {
+  font-size: 13px;
+  color: #718075;
+  margin: 0;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.organic-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.organic-form-grid label,
+.organic-question label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #31543b;
+}
+
+.organic-form-grid input:focus,
+.organic-form-grid select:focus,
+.organic-question textarea:focus {
+  border-color: #4a9257;
+  box-shadow: 0 0 0 3px rgba(74, 146, 87, 0.1);
+}
+
+.organic-question {
+  margin-top: 20px;
+}
+
+.organic-question textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.organic-submit {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #236b39;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.organic-submit:hover:not(:disabled) {
+  background: #174c31;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(35, 107, 57, 0.2);
+}
+
+.organic-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.organic-spinner {
+  animation: organic-spin 1s linear infinite;
+}
+
+@keyframes organic-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.organic-error {
+  background: #fff0ed;
+  border: 1px solid #efc7bf;
+  padding: 13px;
+  border-radius: 9px;
+  color: #a33b29;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+/* =========================================
+   AI RESULT CONTAINER
+========================================= */
+
+.organic-result {
+  margin-top: 25px;
+  border: 1px solid #dce9dc;
+  border-radius: 16px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 8px 25px rgba(30, 70, 40, 0.05);
+}
+
+.organic-result-heading {
+  background: linear-gradient(100deg, #edf7ed, #f5faf3);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 19px 22px;
+  color: #28663b;
+  border-bottom: 1px solid #e1eee1;
+}
+
+.organic-result-heading h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+/* =========================================
+   BEAUTIFUL MARKDOWN AI RESPONSE
+========================================= */
+
+.organic-result-text {
+  padding: 28px;
+  background: #ffffff;
+  color: #34483a;
+  font-size: 15px;
+  line-height: 1.85;
+  overflow-x: auto;
+  overflow-wrap: anywhere;
+}
+
+.organic-result-text > *:first-child {
+  margin-top: 0;
+}
+
+.organic-result-text > *:last-child {
+  margin-bottom: 0;
+}
+
+/* Main headings */
+
+.organic-result-text h1,
+.organic-result-text h2,
+.organic-result-text h3,
+.organic-result-text h4 {
+  color: #176b3a;
+  line-height: 1.4;
+  font-weight: 750;
+}
+
+.organic-result-text h1 {
+  font-size: 25px;
+  margin: 28px 0 15px;
+}
+
+.organic-result-text h2 {
+  font-size: 21px;
+  margin: 30px 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e3eee5;
+}
+
+.organic-result-text h3 {
+  font-size: 17px;
+  margin: 22px 0 10px;
+}
+
+.organic-result-text h4 {
+  font-size: 15px;
+  margin: 18px 0 9px;
+}
+
+/* Paragraphs */
+
+.organic-result-text p {
+  margin: 12px 0;
+  color: #455b49;
+}
+
+/* Bold text */
+
+.organic-result-text strong {
+  color: #176b3a;
+  font-weight: 750;
+}
+
+/* Lists */
+
+.organic-result-text ul,
+.organic-result-text ol {
+  padding-left: 25px;
+  margin: 14px 0;
+}
+
+.organic-result-text li {
+  padding-left: 5px;
+  margin: 9px 0;
+  color: #455b49;
+}
+
+.organic-result-text li::marker {
+  color: #39804c;
+  font-weight: bold;
+}
+
+/* Tables */
+
+.organic-result-text table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 20px 0;
+  border: 1px solid #dce9df;
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.organic-result-text th {
+  background: #eaf5ed;
+  color: #176b3a;
+  font-weight: 750;
+  text-align: left;
+}
+
+.organic-result-text th,
+.organic-result-text td {
+  padding: 13px 15px;
+  border-bottom: 1px solid #e4eee5;
+  border-right: 1px solid #e4eee5;
+  vertical-align: top;
+}
+
+.organic-result-text tr:last-child td {
+  border-bottom: none;
+}
+
+.organic-result-text th:last-child,
+.organic-result-text td:last-child {
+  border-right: none;
+}
+
+.organic-result-text tr:nth-child(even) td {
+  background: #f7fbf8;
+}
+
+.organic-result-text td {
+  color: #455b49;
+}
+
+/* Blockquotes and important notes */
+
+.organic-result-text blockquote {
+  margin: 20px 0;
+  padding: 15px 19px;
+  background: #eff8ef;
+  border-left: 4px solid #39804c;
+  border-radius: 8px;
+  color: #365b3d;
+}
+
+.organic-result-text blockquote p {
+  margin: 5px 0;
+  color: #365b3d;
+}
+
+/* Horizontal separator */
+
+.organic-result-text hr {
+  border: 0;
+  border-top: 1px solid #e1ebe3;
+  margin: 25px 0;
+}
+
+/* Inline code */
+
+.organic-result-text code {
+  background: #edf4ee;
+  color: #176b3a;
+  padding: 3px 7px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+/* Code blocks */
+
+.organic-result-text pre {
+  background: #f3f7f3;
+  padding: 16px;
+  border-radius: 10px;
+  overflow-x: auto;
+  border: 1px solid #e1ebe3;
+}
+
+.organic-result-text pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Links */
+
+.organic-result-text a {
+  color: #267b43;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.organic-result-text a:hover {
+  color: #174c31;
+}
+
+/* Images */
+
+.organic-result-text img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* =========================================
+   SAFETY NOTE
+========================================= */
+
+.organic-result-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px;
+  background: #fff8e8;
+  color: #75591f;
+  font-size: 12px;
+  line-height: 1.7;
+  border-top: 1px solid #f2e8cb;
+}
+
+.organic-result-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* =========================================
+   RESET BUTTON
+========================================= */
+
+.organic-result button {
+  margin: 15px;
+  border: 1px solid #dce7dc;
+  border-radius: 8px;
+  background: white;
+  padding: 10px 15px;
+  color: #28663b;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.organic-result button:hover {
+  background: #edf7ed;
+  border-color: #4c9860;
+}
+
+/* =========================================
+   BOTTOM INFORMATION
+========================================= */
+
+.organic-bottom-note {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 25px;
+  padding: 22px;
+  border-radius: 14px;
+  background: #edf6eb;
+  color: #347b43;
+}
+
+.organic-bottom-note h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.organic-bottom-note p {
+  margin: 0;
+  color: #667c69;
+  font-size: 13px;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 850px) {
+  .organic-guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .organic-hero-icon {
+    display: none;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 550px) {
+  .organic-page {
+    padding: 5px 0 25px;
+  }
+
+  .organic-hero {
+    padding: 24px 20px;
+    min-height: 210px;
+  }
+
+  .organic-guide-grid,
+  .organic-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .organic-guide-card p {
+    min-height: auto;
+  }
+
+  .organic-advisor {
+    padding: 17px;
+  }
+
+  .organic-language {
+    flex-wrap: wrap;
+  }
+
+  .organic-advisor-heading h2 {
+    font-size: 18px;
+  }
+
+  .organic-result-text {
+    padding: 17px;
+    font-size: 14px;
+  }
+
+  .organic-result-text h1 {
+    font-size: 21px;
+  }
+
+  .organic-result-text h2 {
+    font-size: 19px;
+  }
+
+  .organic-result-text h3 {
+    font-size: 16px;
+  }
+
+  .organic-result-text table {
+    font-size: 12px;
+  }
+
+  .organic-result-text th,
+  .organic-result-text td {
+    padding: 9px;
+  }
+
+  .organic-bottom-note {
+    padding: 17px;
+    align-items: flex-start;
+  }
+}
